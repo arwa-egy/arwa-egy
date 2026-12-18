@@ -29,10 +29,9 @@
 
 🚀 Interested in developing impactful AI applications, sharing knowledge, and contributing to the future of intelligent technology.
 
-    </td>
-    <td width="38%" align="center" valign="middle">
+   
      <img src="./assets/portrait-pixels.svg" width="300" alt="Pixel portrait assembling from scattered pixels" />
-    </td>
+    
   </tr>
 </table>
 
