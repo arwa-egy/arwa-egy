@@ -3,12 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Hi%2C%20I'm%20Arwa%20👋&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Specialist%20·%20ML%20·%20Deep%20Learning%20·%20NLP%20·%20Computer%20Vision&descSize=18&descAlignY=58" width="100%" alt="header" />
 </div>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+intelligent+systems+🤖;Machine+Learning+%7C+Deep+Learning+🧠;NLP+%26+Computer+Vision+👁️;Turning+ideas+into+real+AI+products+🚀" alt="Typing SVG" />
-  </a>
-</div>
-
 <br>
 
 <table align="center" width="100%">
@@ -29,9 +23,10 @@
 
 🚀 Interested in developing impactful AI applications, sharing knowledge, and contributing to the future of intelligent technology.
 
-   
-     <img src="./assets/portrait-pixels.svg" width="300" alt="Pixel portrait assembling from scattered pixels" />
-    
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="./assets/portrait-pixels.svg" width="300" alt="Pixel portrait assembling from scattered pixels" />
+    </td>
   </tr>
 </table>
 
