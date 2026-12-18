@@ -30,7 +30,7 @@
 
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/portrait-pixels.svg" width="300" alt="Pixel portrait assembling from scattered pixels" />
+      <img src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.svg" width="300" alt="Pixel portrait assembling from scattered pixels" />
     </td>
   </tr>
 </table>
@@ -88,7 +88,7 @@
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arwa-egy&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity graph" />
+<img src="https://ghchart.rshah.org/8b5cf6/arwa-egy" width="90%" alt="contributions" />
 
 </div>
 
