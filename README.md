@@ -1,4 +1,4 @@
-<!-- ───────────── HEADER ───────────── -->
+[<!-- ───────────── HEADER ───────────── -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,18,24&height=260&section=header&text=Arwa%20Mostafa&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Specialist%20%C2%B7%20ML%20%C2%B7%20Deep%20Learning%20%C2%B7%20NLP%20%C2%B7%20Computer%20Vision&descSize=17&descAlignY=60" width="100%" alt="header" />
 </div>
@@ -30,7 +30,14 @@
 
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.svg" width="260" alt="Pixel portrait assembling from scattered pixels" />
+    
+  <p align="center">
+  <img
+    src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.svg"
+    width="260"
+    alt="Arwa Pixel Portrait"
+  />
+</p>
     </td>
   </tr>
 </table>
@@ -115,3 +122,4 @@
 
 <!-- ───────────── FOOTER ───────────── -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=140&section=footer" width="100%" alt="footer" />
+](https://github.com/arwa-egy/arwa-egy/blob/main/assets/portrait-pixels.svg)https://github.com/arwa-egy/arwa-egy/blob/main/assets/portrait-pixels.svg
