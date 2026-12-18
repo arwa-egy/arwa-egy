@@ -27,18 +27,15 @@
 📚 **Learning:** Python · TensorFlow · PyTorch · data analysis · model optimization
 ⚡ **Exploring:** cloud computing, APIs, Git/GitHub & AI deployment tools
 🚀 **Goal:** impactful AI apps, sharing knowledge, and shaping the future of intelligent tech
-
-    </td>
-    <td width="40%" align="center" valign="middle">
-    
+ 
   <p align="center">
   <img
     src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.svg"
     width="260"
     alt="Arwa Pixel Portrait"
   />
-</p>
-    </td>
+       </p>
+
   </tr>
 </table>
 
