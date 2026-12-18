@@ -30,7 +30,7 @@
 
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.gif" width="260" alt="Pixel portrait assembling from scattered pixels" />
+      <img src="https://raw.githubusercontent.com/arwa-egy/arwa-egy/main/assets/portrait-pixels.svg" width="260" alt="Pixel portrait assembling from scattered pixels" />
     </td>
   </tr>
 </table>
